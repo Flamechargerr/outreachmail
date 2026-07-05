@@ -1,0 +1,114 @@
+# Outreach configuration — edit before running
+
+sender:
+  name: "Anamay Tripathy"
+  email: "tripathy.anamay23@gmail.com"
+  physical_address: "MIT Manipal, Madhava Nagar, Manipal, Karnataka 576104, India"  # CAN-SPAM required
+  signature: |
+    Best,
+    Anamay Tripathy
+    B.Tech Data Science, MIT Manipal (2027)
+    github.com/Flamechargerr · anamay.vercel.app
+
+# Gmail sending limits (do not exceed — Google will suspend)
+limits:
+  daily_cap: 50           # personal Gmail hard cap is ~500/day but 50 keeps reputation clean
+  min_seconds_between: 90 # looks human
+  per_domain_cap: 50      # never spam a single company
+  jitter_seconds_min: 30  # random extra delay min
+  jitter_seconds_max: 120 # random extra delay max
+
+# SMTP verification
+smtp:
+  timeout_seconds: 8
+  verify_from: "verify@internmailer.invalid"  # RFC 5321 sender for RCPT TO probe
+  catch_all_skip: true   # if domain accepts any RCPT (catch-all), don't trust 250
+  retries: 2
+
+# Pattern guessing — order matters
+patterns:
+  - "{first}.{last}@{domain}"
+  - "{first}{last}@{domain}"
+  - "{f}{last}@{domain}"
+  - "{first}@{domain}"
+  - "{first}.{l}@{domain}"
+  - "{f}.{last}@{domain}"
+  - "{last}.{first}@{domain}"
+
+# Built-in finance company domain map (extend freely)
+# Used when the CSV row has an empty Company field
+company_domains:
+  "goldman sachs": "goldmansachs.com"
+  "goldman": "goldmansachs.com"
+  "jpmorgan": "jpmchase.com"
+  "jp morgan": "jpmchase.com"
+  "j.p. morgan": "jpmchase.com"
+  "morgan stanley": "morganstanley.com"
+  "bank of america": "bofa.com"
+  "bofa": "bofa.com"
+  "citi": "citigroup.com"
+  "citigroup": "citigroup.com"
+  "mckinsey": "mckinsey.com"
+  "bain": "bain.com"
+  "bcg": "bcg.com"
+  "deloitte": "deloitte.com"
+  "pwc": "pwc.com"
+  "ey": "ey.com"
+  "kpmg": "kpmg.com"
+  "google": "google.com"
+  "microsoft": "microsoft.com"
+  "amazon": "amazon.com"
+  "meta": "meta.com"
+  "apple": "apple.com"
+  "netflix": "netflix.com"
+  "stripe": "stripe.com"
+  "razorpay": "razorpay.com"
+  "cred": "cred.club"
+  "phonepe": "phonepe.com"
+  "credavenue": "credavenue.com"
+  "intellect": "intellectdesign.com"
+  "mastercard": "mastercard.com"
+  "visa": "visa.com"
+  "wells fargo": "wellsfargo.com"
+  "blackrock": "blackrock.com"
+  "bridgewater": "bridgewater.com"
+  "citadel": "citadel.com"
+  "two sigma": "twosigma.com"
+  "janestreet": "janestreet.com"
+  "hudson river trading": "hudsonrivertrading.com"
+  "hrt": "hudsonrivertrading.com"
+  "deutsche bank": "db.com"
+  "hsbc": "hsbc.com"
+  "barclays": "barclays.com"
+  "ubs": "ubs.com"
+  "credit suisse": "credit-suisse.com"
+  "nomura": "nomura.com"
+  "axis bank": "axisbank.com"
+  "hdfc": "hdfcbank.com"
+  "icici": "icicibank.com"
+  "sbi": "sbi.co.in"
+  "tata": "tata.com"
+  "reliance": "ril.com"
+  "infosys": "infosys.com"
+  "tcs": "tcs.com"
+  "wipro": "wipro.com"
+  "hcl": "hcltech.com"
+  "accenture": "accenture.com"
+  "capgemini": "capgemini.com"
+  "cognizant": "cognizant.com"
+
+# Personalization hooks (read from candidate_profile.md at runtime)
+profile_path: "../candidate_profile.md"
+
+# X-ray search
+xray:
+  daily_query_cap: 30       # Google's anti-bot kicks in fast
+  min_seconds_between: 10
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_4) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+
+# Priority scoring weights (used to rank unknown contacts for manual extension work)
+priority:
+  vp_keywords: ["vice president", "vp", "head", "director", "lead", "principal"]
+  finance_industry_bonus: 1.5
+  large_company_threshold: 100000   # employee count
+  small_company_threshold: 5000

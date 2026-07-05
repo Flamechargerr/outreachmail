@@ -1,0 +1,718 @@
+companies:
+- name: Google
+  domain: google.com
+  sector: tech
+- name: Microsoft
+  domain: microsoft.com
+  sector: tech
+- name: Amazon
+  domain: amazon.com
+  sector: tech
+- name: Meta
+  domain: meta.com
+  sector: tech
+- name: Apple
+  domain: apple.com
+  sector: tech
+- name: Netflix
+  domain: netflix.com
+  sector: tech
+- name: Nvidia
+  domain: nvidia.com
+  sector: tech
+- name: Salesforce
+  domain: salesforce.com
+  sector: tech
+- name: Oracle
+  domain: oracle.com
+  sector: tech
+- name: Adobe
+  domain: adobe.com
+  sector: tech
+- name: Intel
+  domain: intel.com
+  sector: tech
+- name: Cisco
+  domain: cisco.com
+  sector: tech
+- name: IBM
+  domain: ibm.com
+  sector: tech
+- name: SAP
+  domain: sap.com
+  sector: tech
+- name: ServiceNow
+  domain: servicenow.com
+  sector: tech
+- name: Workday
+  domain: workday.com
+  sector: tech
+- name: Atlassian
+  domain: atlassian.com
+  sector: tech
+- name: Twilio
+  domain: twilio.com
+  sector: tech
+- name: Stripe
+  domain: stripe.com
+  sector: tech
+- name: Shopify
+  domain: shopify.com
+  sector: tech
+- name: Spotify
+  domain: spotify.com
+  sector: tech
+- name: Airbnb
+  domain: airbnb.com
+  sector: tech
+- name: Uber
+  domain: uber.com
+  sector: tech
+- name: Lyft
+  domain: lyft.com
+  sector: tech
+- name: DoorDash
+  domain: doordash.com
+  sector: tech
+- name: Pinterest
+  domain: pinterest.com
+  sector: tech
+- name: Snap
+  domain: snap.com
+  sector: tech
+- name: Reddit
+  domain: reddit.com
+  sector: tech
+- name: Coinbase
+  domain: coinbase.com
+  sector: tech
+- name: Robinhood
+  domain: robinhood.com
+  sector: tech
+- name: Plaid
+  domain: plaid.com
+  sector: tech
+- name: Datadog
+  domain: datadoghq.com
+  sector: tech
+- name: Snowflake
+  domain: snowflake.com
+  sector: tech
+- name: MongoDB
+  domain: mongodb.com
+  sector: tech
+- name: Confluent
+  domain: confluent.io
+  sector: tech
+- name: HashiCorp
+  domain: hashicorp.com
+  sector: tech
+- name: Cloudflare
+  domain: cloudflare.com
+  sector: tech
+- name: GitLab
+  domain: gitlab.com
+  sector: tech
+- name: Elastic
+  domain: elastic.co
+  sector: tech
+- name: Splunk
+  domain: splunk.com
+  sector: tech
+- name: Palo Alto Networks
+  domain: paloaltonetworks.com
+  sector: tech
+- name: CrowdStrike
+  domain: crowdstrike.com
+  sector: tech
+- name: Zscaler
+  domain: zscaler.com
+  sector: tech
+- name: Okta
+  domain: okta.com
+  sector: tech
+- name: Asana
+  domain: asana.com
+  sector: tech
+- name: Notion
+  domain: notion.so
+  sector: tech
+- name: Figma
+  domain: figma.com
+  sector: tech
+- name: Canva
+  domain: canva.com
+  sector: tech
+- name: Calendly
+  domain: calendly.com
+  sector: tech
+- name: Ramp
+  domain: ramp.com
+  sector: tech
+- name: Brex
+  domain: brex.com
+  sector: tech
+- name: Rippling
+  domain: rippling.com
+  sector: tech
+- name: Mercury
+  domain: mercury.com
+  sector: tech
+- name: Chime
+  domain: chime.com
+  sector: tech
+- name: SoFi
+  domain: sofi.com
+  sector: tech
+- name: Wayfair
+  domain: wayfair.com
+  sector: tech
+- name: Dropbox
+  domain: dropbox.com
+  sector: tech
+- name: Box
+  domain: box.com
+  sector: tech
+- name: Block
+  domain: block.xyz
+  sector: tech
+- name: Palantir
+  domain: palantir.com
+  sector: tech
+- name: OpenAI
+  domain: openai.com
+  sector: tech
+- name: Anthropic
+  domain: anthropic.com
+  sector: tech
+- name: xAI
+  domain: x.ai
+  sector: tech
+- name: Roblox
+  domain: roblox.com
+  sector: tech
+- name: Discord
+  domain: discord.com
+  sector: tech
+- name: LinkedIn
+  domain: linkedin.com
+  sector: tech
+- name: eBay
+  domain: ebay.com
+  sector: tech
+- name: Twitter
+  domain: x.com
+  sector: tech
+- name: Walmart
+  domain: walmart.com
+  sector: tech
+- name: TikTok
+  domain: tiktok.com
+  sector: tech
+- name: ByteDance
+  domain: bytedance.com
+  sector: tech
+- name: Waymo
+  domain: waymo.com
+  sector: tech
+- name: Cruise
+  domain: getcruise.com
+  sector: tech
+- name: Instacart
+  domain: instacart.com
+  sector: tech
+- name: Grammarly
+  domain: grammarly.com
+  sector: tech
+- name: Airtable
+  domain: airtable.com
+  sector: tech
+- name: Zapier
+  domain: zapier.com
+  sector: tech
+- name: HubSpot
+  domain: hubspot.com
+  sector: tech
+- name: Zendesk
+  domain: zendesk.com
+  sector: tech
+- name: Square
+  domain: block.xyz
+  sector: tech
+- name: Goldman Sachs
+  domain: goldmansachs.com
+  sector: bank
+- name: JPMorgan Chase
+  domain: jpmchase.com
+  sector: bank
+- name: Morgan Stanley
+  domain: morganstanley.com
+  sector: bank
+- name: Bank of America
+  domain: bofa.com
+  sector: bank
+- name: Citigroup
+  domain: citigroup.com
+  sector: bank
+- name: Wells Fargo
+  domain: wellsfargo.com
+  sector: bank
+- name: BNY Mellon
+  domain: bnymellon.com
+  sector: bank
+- name: State Street
+  domain: statestreet.com
+  sector: bank
+- name: Capital One
+  domain: capitalone.com
+  sector: bank
+- name: PNC
+  domain: pnc.com
+  sector: bank
+- name: US Bank
+  domain: usbank.com
+  sector: bank
+- name: TD Bank
+  domain: td.com
+  sector: bank
+- name: Fifth Third
+  domain: 53.com
+  sector: bank
+- name: Barclays
+  domain: barclays.com
+  sector: bank
+- name: UBS
+  domain: ubs.com
+  sector: bank
+- name: Deutsche Bank
+  domain: db.com
+  sector: bank
+- name: HSBC
+  domain: hsbc.com
+  sector: bank
+- name: BNP Paribas
+  domain: bnpparibas.com
+  sector: bank
+- name: Societe Generale
+  domain: sg.com
+  sector: bank
+- name: Mizuho
+  domain: mizuhogroup.com
+  sector: bank
+- name: MUFG
+  domain: mufg.jp
+  sector: bank
+- name: Nomura
+  domain: nomura.com
+  sector: bank
+- name: RBC
+  domain: rbc.com
+  sector: bank
+- name: Scotiabank
+  domain: scotiabank.com
+  sector: bank
+- name: BMO
+  domain: bmo.com
+  sector: bank
+- name: Standard Chartered
+  domain: sc.com
+  sector: bank
+- name: Santander
+  domain: santander.com
+  sector: bank
+- name: ING
+  domain: ing.com
+  sector: bank
+- name: BlackRock
+  domain: blackrock.com
+  sector: finance
+- name: Vanguard
+  domain: vanguard.com
+  sector: finance
+- name: Fidelity
+  domain: fidelity.com
+  sector: finance
+- name: T. Rowe Price
+  domain: troweprice.com
+  sector: finance
+- name: Charles Schwab
+  domain: schwab.com
+  sector: finance
+- name: Ameriprise
+  domain: ameriprise.com
+  sector: finance
+- name: Franklin Templeton
+  domain: franklintempleton.com
+  sector: finance
+- name: Invesco
+  domain: invesco.com
+  sector: finance
+- name: TIAA
+  domain: tiaa.org
+  sector: finance
+- name: Raymond James
+  domain: raymondjames.com
+  sector: finance
+- name: Stifel
+  domain: stifel.com
+  sector: finance
+- name: Edward Jones
+  domain: edwardjones.com
+  sector: finance
+- name: Jefferies
+  domain: jefferies.com
+  sector: finance
+- name: Citadel
+  domain: citadel.com
+  sector: finance
+- name: Citadel Securities
+  domain: citadelsecurities.com
+  sector: finance
+- name: Two Sigma
+  domain: twosigma.com
+  sector: finance
+- name: Jane Street
+  domain: janestreet.com
+  sector: finance
+- name: Hudson River Trading
+  domain: hudsonrivertrading.com
+  sector: finance
+- name: Bridgewater
+  domain: bridgewater.com
+  sector: finance
+- name: Renaissance Technologies
+  domain: rentec.com
+  sector: finance
+- name: D.E. Shaw
+  domain: deshaw.com
+  sector: finance
+- name: AQR
+  domain: aqr.com
+  sector: finance
+- name: Man Group
+  domain: man.com
+  sector: finance
+- name: Millennium
+  domain: mip.com
+  sector: finance
+- name: Balyasny
+  domain: bamfunds.com
+  sector: finance
+- name: Schonfeld
+  domain: schonfeld.com
+  sector: finance
+- name: Point72
+  domain: point72.com
+  sector: finance
+- name: Squarepoint
+  domain: sqpoint.com
+  sector: finance
+- name: Optiver
+  domain: optiver.com
+  sector: finance
+- name: IMC
+  domain: imc.com
+  sector: finance
+- name: Susquehanna
+  domain: sig.com
+  sector: finance
+- name: DRW
+  domain: drw.com
+  sector: finance
+- name: Jump Trading
+  domain: jumptrading.com
+  sector: finance
+- name: Virtu Financial
+  domain: virtu.com
+  sector: finance
+- name: Flow Traders
+  domain: flowtraders.com
+  sector: finance
+- name: Akuna Capital
+  domain: akunacapital.com
+  sector: finance
+- name: Tower Research Capital
+  domain: tower-research.com
+  sector: finance
+- name: WorldQuant
+  domain: worldquant.com
+  sector: finance
+- name: Belvedere Trading
+  domain: belvederetrading.com
+  sector: finance
+- name: Five Rings
+  domain: fiverings.com
+  sector: finance
+- name: Voleon
+  domain: voleon.com
+  sector: finance
+- name: XTX Markets
+  domain: xtxmarkets.com
+  sector: finance
+- name: Maven Securities
+  domain: mavensecurities.com
+  sector: finance
+- name: Radix Trading
+  domain: radixtrading.com
+  sector: finance
+- name: TGS Management
+  domain: tgsam.com
+  sector: finance
+- name: Thinknum
+  domain: thinknum.com
+  sector: finance
+- name: Andreessen Horowitz
+  domain: a16z.com
+  sector: finance
+- name: Lazard
+  domain: lazard.com
+  sector: finance
+- name: Evercore
+  domain: evercore.com
+  sector: finance
+- name: Moelis
+  domain: moelis.com
+  sector: finance
+- name: Centerview
+  domain: centerview.com
+  sector: finance
+- name: PJT Partners
+  domain: pjtpartners.com
+  sector: finance
+- name: Perella Weinberg
+  domain: pwpartners.com
+  sector: finance
+- name: LionTree
+  domain: liontree.com
+  sector: finance
+- name: Greenhill
+  domain: greenhill.com
+  sector: finance
+- name: Allen & Company
+  domain: allenco.com
+  sector: finance
+- name: Rothschild & Co
+  domain: rothschildandco.com
+  sector: finance
+- name: McKinsey
+  domain: mckinsey.com
+  sector: consulting
+- name: BCG
+  domain: bcg.com
+  sector: consulting
+- name: Bain
+  domain: bain.com
+  sector: consulting
+- name: Deloitte
+  domain: deloitte.com
+  sector: consulting
+- name: PwC
+  domain: pwc.com
+  sector: consulting
+- name: EY
+  domain: ey.com
+  sector: consulting
+- name: KPMG
+  domain: kpmg.com
+  sector: consulting
+- name: Accenture
+  domain: accenture.com
+  sector: consulting
+- name: Capgemini
+  domain: capgemini.com
+  sector: consulting
+- name: Cognizant
+  domain: cognizant.com
+  sector: consulting
+- name: IBM Consulting
+  domain: ibm.com
+  sector: consulting
+- name: Oliver Wyman
+  domain: oliverwyman.com
+  sector: consulting
+- name: Kearney
+  domain: kearney.com
+  sector: consulting
+- name: Roland Berger
+  domain: rolandberger.com
+  sector: consulting
+- name: LEK Consulting
+  domain: lek.com
+  sector: consulting
+- name: Strategy&
+  domain: strategyand.pwc.com
+  sector: consulting
+- name: Booz Allen Hamilton
+  domain: bah.com
+  sector: consulting
+- name: Alvarez & Marsal
+  domain: alvarezandmarsal.com
+  sector: consulting
+- name: FTI Consulting
+  domain: fticonsulting.com
+  sector: consulting
+- name: Slalom
+  domain: slalom.com
+  sector: consulting
+- name: West Monroe
+  domain: westmonroe.com
+  sector: consulting
+- name: Thoughtworks
+  domain: thoughtworks.com
+  sector: consulting
+- name: Genpact
+  domain: genpact.com
+  sector: consulting
+- name: Infosys
+  domain: infosys.com
+  sector: india-it
+- name: TCS
+  domain: tcs.com
+  sector: india-it
+- name: Wipro
+  domain: wipro.com
+  sector: india-it
+- name: HCL
+  domain: hcltech.com
+  sector: india-it
+- name: Tech Mahindra
+  domain: techmahindra.com
+  sector: india-it
+- name: LTIMindtree
+  domain: ltimindtree.com
+  sector: india-it
+- name: Mphasis
+  domain: mphasis.com
+  sector: india-it
+- name: Persistent
+  domain: persistent.com
+  sector: india-it
+- name: Coforge
+  domain: coforge.com
+  sector: india-it
+- name: Hexaware
+  domain: hexaware.com
+  sector: india-it
+- name: Zensar
+  domain: zensar.com
+  sector: india-it
+- name: Birlasoft
+  domain: birlasoft.com
+  sector: india-it
+- name: HDFC Bank
+  domain: hdfcbank.com
+  sector: india-bank
+- name: ICICI Bank
+  domain: icicibank.com
+  sector: india-bank
+- name: State Bank of India
+  domain: sbi.co.in
+  sector: india-bank
+- name: Axis Bank
+  domain: axisbank.com
+  sector: india-bank
+- name: Kotak Mahindra Bank
+  domain: kotak.com
+  sector: india-bank
+- name: IndusInd Bank
+  domain: indusind.com
+  sector: india-bank
+- name: Yes Bank
+  domain: yesbank.in
+  sector: india-bank
+- name: Federal Bank
+  domain: federalbank.co.in
+  sector: india-bank
+- name: IDFC First Bank
+  domain: idfcfirstbank.com
+  sector: india-bank
+- name: Bandhan Bank
+  domain: bandhanbank.com
+  sector: india-bank
+- name: AU Small Finance Bank
+  domain: aubank.in
+  sector: india-bank
+- name: RBL Bank
+  domain: rblbank.com
+  sector: india-bank
+- name: IDBI Bank
+  domain: idbibank.in
+  sector: india-bank
+- name: Bank of Baroda
+  domain: bankofbaroda.in
+  sector: india-bank
+- name: Punjab National Bank
+  domain: pnbindia.in
+  sector: india-bank
+- name: Canara Bank
+  domain: canarabank.com
+  sector: india-bank
+- name: Union Bank of India
+  domain: unionbankofindia.co.in
+  sector: india-bank
+- name: Indian Bank
+  domain: indianbank.in
+  sector: india-bank
+- name: Bank of India
+  domain: bankofindia.co.in
+  sector: india-bank
+- name: Razorpay
+  domain: razorpay.com
+  sector: india-fintech
+- name: Cred
+  domain: cred.club
+  sector: india-fintech
+- name: PhonePe
+  domain: phonepe.com
+  sector: india-fintech
+- name: Paytm
+  domain: paytm.com
+  sector: india-fintech
+- name: Zerodha
+  domain: zerodha.com
+  sector: india-fintech
+- name: Groww
+  domain: groww.in
+  sector: india-fintech
+- name: Lendingkart
+  domain: lendingkart.com
+  sector: india-fintech
+- name: PolicyBazaar
+  domain: policybazaar.com
+  sector: india-fintech
+- name: BharatPe
+  domain: bharatpe.com
+  sector: india-fintech
+- name: Meesho
+  domain: meesho.com
+  sector: india-fintech
+- name: Swiggy
+  domain: swiggy.com
+  sector: india-fintech
+- name: Zomato
+  domain: zomato.com
+  sector: india-fintech
+- name: Ola
+  domain: olacabs.com
+  sector: india-fintech
+- name: Flipkart
+  domain: flipkart.com
+  sector: india-fintech
+- name: Myntra
+  domain: myntra.com
+  sector: india-fintech
+- name: Nykaa
+  domain: nykaa.com
+  sector: india-fintech
+- name: Dream11
+  domain: dream11.com
+  sector: india-fintech
+- name: Freshworks
+  domain: freshworks.com
+  sector: india-fintech
+- name: Zoho
+  domain: zoho.com
+  sector: india-fintech
+- name: Intellect Design
+  domain: intellectdesign.com
+  sector: india-fintech
